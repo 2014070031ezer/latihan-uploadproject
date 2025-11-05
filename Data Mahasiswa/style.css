@@ -1,0 +1,31 @@
+/* Mengatur seluruh halaman */
+body {
+  background-color: cyan; /* Warna latar belakang */
+  display: flex;          /* Agar elemen bisa ditengah */
+  justify-content: center;/* Posisi horizontal ke tengah */
+  align-items: center;    /* Posisi vertikal ke tengah */
+  height: 100vh;          /* Tinggi penuh layar */
+  margin: 0;              /* Hilangkan margin default */
+  font-family: Arial, sans-serif;
+}
+
+/* Mengatur tampilan tabel */
+table {
+  border-collapse: collapse; /* Gabungkan garis border */
+  text-align: center;        /* Teks di tengah */
+  background-color: white;   /* Latar tabel putih agar kontras */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* Sedikit bayangan */
+}
+
+/* Gaya untuk sel tabel */
+th, td {
+  border: 1px solid #333; /* Garis hitam */
+  padding: 10px 20px;
+}
+
+/* Warna khusus untuk header tabel */
+th {
+  background-color: #00bcd4; /* Biru muda */
+  color: white;
+}
+

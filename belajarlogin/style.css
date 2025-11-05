@@ -1,0 +1,87 @@
+.container{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+}
+
+/* General page style */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #cbe9ff, #f5fbff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container for the login box */
+.container {
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+}
+
+/* Heading style */
+h2 {
+    color: #007bff;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Input field design */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #bcdffb;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+/* Focus effect for inputs */
+input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+/* Login button style */
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Register link text */
+.tombol {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.tombol a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.tombol a:hover {
+    text-decoration: underline;
+}
+
